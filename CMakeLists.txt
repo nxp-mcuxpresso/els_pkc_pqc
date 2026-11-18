@@ -11,7 +11,7 @@ if (CONFIG_MCUX_COMPONENT_component.els_pkc_pqc.doc.mcxn)
         SOURCES
                 doc/mcxn_pqc/html/*.*
                 doc/mcxn_pqc/html/search/*.*
-                LA_OPT_Online_Code_Hosting.htm
+                LICENSE.html
                 ReleaseNotes_PQC.txt
                 SBOM-MCU_CL-Nirvana_PQC_SDK_V6.0.0_PQC.spdx.json
                 BASE_PATH ${SdkRootDirPath}/components/els_pkc/pqc/
